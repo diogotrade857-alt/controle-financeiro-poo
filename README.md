@@ -2,7 +2,7 @@
 
 Este projeto foi desenvolvido individualmente como avaliação da segunda unidade da disciplina de Programação Orientada a Objetos (POO).
 
-##Sobre o Projeto e Minha Trajetória
+## Sobre o Projeto e Minha Trajetória
 O objetivo deste sistema é gerenciar movimentações financeiras diárias, separando o que é ganho (receitas) do que é gasto (despesas).
 
 No semestre passado, eu tinha desenvolvido uma versão inicial deste mesmo sistema usando a lógica de programação estruturada (procedural), baseada em funções comuns e listas simples. Funcionava, mas confesso que conforme o código ia crescendo, ficava muito confuso lembrar o que cada índice de lista fazia (como saber se `t[2]` era o valor ou a categoria) e qualquer erro de digitação quebrava o saldo.
